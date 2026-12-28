@@ -1,3 +1,22 @@
+# Gambonanza NX — touch and audio fork
+
+Unofficial changes to [Gambonanza NX by lucarchives](https://github.com/lucarchives/Gambonanza-NX), based on [1.1.6](https://github.com/lucarchives/Gambonanza-NX/commit/5ce6ae9464b2ff5cec42355c86ea3cf50b004faf). The original port and its installation notes are credited below.
+
+### Changes in 1.1.6-local7
+
+- Convert 24 kHz audio to the Switch's 48 kHz output and preserve 48 kHz input.
+- Use touch and Joy-Con navigation together. Tap menu items once and drag volume sliders. Tap a shop item twice to confirm.
+- Move pieces by dragging or by tapping a reserve piece and its destination. Touch handling targets handheld mode at 1280 × 720.
+- To restore the original input path, create an empty file named `legacy_input` beside the NRO and restart. Remove it to restore hybrid controls.
+
+This is an experimental source update for the Android 1.5.7 build. Back up your saves before testing. Selected ARM64 functions and simulated inputs have been tested. Full device testing is still needed. The upstream release linked below does not include these changes. No game files are supplied.
+
+Please report the build number, game screen, input sequence and expected and actual behavior. Do not attach game files, keys or personal saves.
+
+---
+
+## Original project documentation
+
 # Gambonanza NX
 
 **Offline homebrew port of Gambonanza for Nintendo Switch 1 — version 1.1.6.** The NRO loads the ARM64 libraries from the Android APK 1.5.7 (Unity 6000.3.28f1, IL2CPP). It gives them an emulated Android environment: JNI, Looper, EGL, AAudio and files. The game is fully playable at 60 frames per second, including menus, runs, the shop and saves. Sound, the touch screen and the Joy-Con all work.
